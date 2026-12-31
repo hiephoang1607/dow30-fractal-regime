@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Mật khẩu, API key
+.env
+.streamlit/secrets.toml
+
+# IDE, hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+
+# Dữ liệu giá Yahoo Finance: không phân phối lại
+data/raw/**
+!data/raw/.gitkeep
+data/processed/daily_clean.parquet/
+data/processed/intraday_1m_clean.parquet/
+data/processed/dollar_bars.parquet
+data/processed/volume_bars.parquet
+data/processed/volatility_estimates.parquet
+data/processed/regime_predictions.parquet

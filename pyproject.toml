@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dow30-fractal"
+version = "0.1.0"
+description = "Dow Jones 30 EDA, Fractal Analysis, Structural Breaks & Regime Detection"
+authors = [{name = "Quant Research"}]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "numpy>=1.24.0,<3.0.0",
+    "pandas>=2.0.0,<4.0.0",
+    "pyarrow>=14.0.0,<25.0.0",
+    "yfinance>=1.4.0,<2.0.0",
+    "scipy>=1.10.0",
+    "statsmodels>=0.15.0",
+    "scikit-learn>=1.3.0",
+    "ruptures>=1.1.8",
+    "hmmlearn>=0.3.0",
+    "streamlit>=1.50.0",
+    "plotly>=5.17.0",
+    "matplotlib>=3.7.0",
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0"
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q --durations=5"
+testpaths = ["tests"]
+pythonpath = ["."]
